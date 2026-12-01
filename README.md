@@ -102,12 +102,17 @@ $ doxygen Doxyfile
 
 ## Contributing
 We enthusiastically encourage and welcome contributions.
+Contributions are accepted under GPL-3.0-or-later WITH the
+[Quadrate Embedding Exception](LICENSE-EXCEPTION).
 
 ## License
 This project is licensed under the GNU General Public License, version 3 or
 (at your option) any later version. See [COPYING](COPYING) for the full text.
+As an additional permission, libu8t may be distributed as part of Quadrate's
+`libqd` under any licence, subject to the conditions of the
+[Quadrate Embedding Exception](LICENSE-EXCEPTION).
 
-SPDX-License-Identifier: GPL-3.0-or-later
+SPDX-License-Identifier: GPL-3.0-or-later WITH AdditionRef-Quadrate-Embedding-Exception
 
 [nova-r8]: https://git.sr.ht/~klahr/nova-r8
 

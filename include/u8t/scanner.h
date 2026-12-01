@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: GPL-3.0-or-later */
+/* SPDX-License-Identifier: GPL-3.0-or-later WITH AdditionRef-Quadrate-Embedding-Exception */
 
 /*! \file scanner.h
 	\brief A simple UTF-8 scanner for tokenizing strings.

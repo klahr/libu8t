@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: GPL-3.0-or-later */
+/* SPDX-License-Identifier: GPL-3.0-or-later WITH AdditionRef-Quadrate-Embedding-Exception */
 
 #include <u8t/scanner.h>
 #include <string.h>
